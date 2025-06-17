@@ -1,0 +1,128 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #f5f5f5;
+    color: #333;
+  }
+  
+  header {
+    background-color: #111;
+    padding: 20px 40px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+  }
+  
+  .navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .logo {
+    color: #fff;
+    font-size: 1.5rem;
+    font-weight: bold;
+  }
+  
+  .nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+  }
+  
+  .nav-links li a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+  }
+  
+  .nav-links li a:hover {
+    color: #00bcd4;
+  }
+  .nav-links a.active {
+    border-bottom: 2px solid #00bcd4;
+  }  
+  
+  .section {
+    padding: 60px 40px;
+  }
+  
+  .home {
+    text-align: center;
+    background-color: #e0f7fa;
+  }
+  
+  .profile-pic {
+    width: 150px;
+    border-radius: 50%;
+    margin-bottom: 20px;
+  }
+  
+  .home h1 {
+    font-size: 2.5rem;
+  }
+  
+  .home h1 span {
+    color: #00796b;
+  }
+  
+  .projects .project-card {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    margin-top: 20px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  }
+  
+  footer {
+    text-align: center;
+    padding: 20px;
+    background: #111;
+    color: #fff;
+  }
+  .contact i {
+    margin-right: 8px;
+    color: #00796b;
+  }
+  .contact a {
+    text-decoration: none;
+    color: #00796b;
+  }
+  .contact a:hover {
+    text-decoration: underline;
+  }
+  .typing-text {
+    font-size: 1.2rem;
+    color: #555;
+    height: 30px;
+    margin-top: 10px;
+  }
+  .download-btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 20px;
+    background-color: #00796b;
+    color: #fff;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background 0.3s ease;
+  }
+  
+  .download-btn:hover {
+    background-color: #004d40;
+  }
+  
+  .download-btn i {
+    margin-right: 8px;
+  }
+    
+  
+  
