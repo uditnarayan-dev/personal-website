@@ -1,0 +1,265 @@
+:root {
+  --bg-color: #0d1117;
+  --text-color: #ffffff;
+  --accent-color: #00adb5;
+  --card-bg: #161b22;
+}
+
+.light-mode {
+  --bg-color: #f9f9f9;
+  --text-color: #000000;
+  --card-bg: #ffffff;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  margin: 0;
+  padding: 0;
+  transition: all 0.3s ease;
+}
+
+/* ===== Navbar ===== */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 5%;
+  position: sticky;
+  top: 0;
+  background-color: var(--bg-color);
+  z-index: 1000;
+}
+.navbar .logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: var(--accent-color);
+}
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 1rem;
+}
+.nav-links a, #theme-toggle {
+  color: var(--text-color);
+  text-decoration: none;
+  font-weight: 500;
+  cursor: pointer;
+  background: none;
+  border: none;
+  font-size: 1rem;
+}
+
+/* ===== Hero Section ===== */
+
+.hero {
+  position: relative;
+  width: 100%;
+  margin-bottom: 80px; /* added space below for breathing room */
+}
+
+.hero-banner {
+  width: 100%;
+  height: 270px;
+  background-image: url('../assets/BANNER2.png');
+  background-size: cover;
+  background-position: center;
+}
+
+.hero-content {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  max-width: 1200px;
+  margin: -80px auto 0; /* pull content up slightly, reduced overlap */
+  padding: 0 20px;
+  position: relative;
+  z-index: 2;
+}
+
+.profile-pic {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 6px solid white;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  position: relative;
+}
+
+.text-block h1 {
+  font-size: 2.5rem;
+  margin: 80px auto 0;
+  
+}
+
+.text-block p {
+  font-size: 1rem;
+  margin-bottom: 20px;
+  line-height: 1.5;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 15px;
+}
+
+.btn, .btn-outline {
+  padding: 10px 20px;
+  border-radius: 25px;
+  font-size: 0.95rem;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.btn {
+  background-color: #b64fd9;
+  color: white;
+}
+
+.btn:hover {
+  opacity: 0.9;
+}
+
+.btn-outline {
+  border: 2px solid #b64fd9;
+  color: #b64fd9;
+  background: transparent;
+}
+
+.btn-outline:hover {
+  background-color: #b64fd9;
+  color: white;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .hero-content {
+    flex-direction: column;
+    text-align: center;
+    margin-top: -60px;
+  }
+
+  .profile-pic {
+    width: 150px;
+    height: 150px;
+  }
+
+  .text-block h1 {
+    font-size: 2rem;
+  }
+}
+
+
+
+
+/* ===== Sections ===== */
+.section {
+  padding: 3rem 5%;
+}
+.section h2 {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+/* ===== Skills ===== */
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 1rem;
+  text-align: center;
+}
+.skill {
+  background-color: var(--card-bg);
+  padding: 1rem;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.skill:hover {
+  background-color: var(--accent-color);
+  color: #fff;
+}
+
+/* ===== Modal ===== */
+.modal {
+  display: none;
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background-color: rgba(0,0,0,0.8);
+  justify-content: center;
+  align-items: center;
+}
+.modal-content {
+  background-color: var(--card-bg);
+  padding: 2rem;
+  border-radius: 10px;
+  max-width: 400px;
+  text-align: center;
+}
+.close {
+  float: right;
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+
+/* ===== Projects ===== */
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+.project-card {
+  background-color: var(--card-bg);
+  padding: 1rem;
+  border-radius: 8px;
+  transition: transform 0.3s ease;
+}
+.project-card:hover {
+  transform: translateY(-5px);
+}
+.project-card h3 {
+  color: var(--accent-color);
+}
+.project-buttons {
+  margin-top: 1rem;
+}
+
+/* ===== Contact ===== */
+.contact-icons {
+  text-align: center;
+}
+.icons-row {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  margin-top: 1rem;
+}
+.icons-row a {
+  text-decoration: none;
+  color: var(--text-color);
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+.icons-row a:hover {
+  color: var(--accent-color);
+}
+
+/* ===== Footer ===== */
+footer {
+  text-align: center;
+  padding: 1.5rem;
+  background-color: var(--bg-color);
+}
+footer .socials a {
+  color: var(--accent-color);
+  margin: 0 0.5rem;
+  font-size: 1.2rem;
+}
