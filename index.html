@@ -3,127 +3,141 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Udit | DevOps Engineer</title>
-  <link rel="stylesheet" href="style.css" />
-  <!-- Font Awesome CDN -->
-<link
-rel="stylesheet"
-href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
-/>
-
+  <title>Udit- Builder & Developer</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="icon" href="assets/profile.jpeg" type="image/jpeg" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
 </head>
 <body>
-  <header>
-    <nav class="navbar">
-      <div class="logo">Udit</div>
-      <ul class="nav-links">
-        <li><a href="#home">Home</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-    </nav>
-  </header>
 
-  <section id="home" class="section home">
-    <div class="intro">
-      <img src="assets/profile.jpeg" alt="Udit" class="profile-pic" />
-      <h1>Hello, I'm <span>Udit</span></h1>
-      <a href="assets/Udit_Resume.pdf" class="download-btn" download>
-        <i class="fas fa-download"></i> Download Resume
-      </a>
-      
-      <p class="typing-text">
-        <span id="typing"></span>
-      </p>
-      
-    </div>
-  </section>
+<!-- ===== NAVBAR ===== -->
+<header>
+  <nav class="navbar">
+    <div class="logo">Udit</div>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><button id="theme-toggle"><i class="fas fa-adjust"></i></button></li>
+    </ul>
+  </nav>
+</header>
 
-  <section id="about" class="section about">
-    <h2>About Me</h2>
-    <p>I’m passionate about technology, DevOps, and building efficient systems. I’m currently learning and building projects to land a top DevOps role.</p>
-  </section>
+<!-- ===== HERO ===== -->
+<section class="hero">
+  <div class="hero-banner"></div>
+  
+  <div class="hero-content">
+    <img src="assets/linkedi_profile_pic.jpg" alt="Profile" class="profile-pic" />
+    <div class="text-block">
+      <h1>Udit Narayan Jena</h1>
+      <p>Django Backend Developer | Built & Deployed 3 Real-World Projects on AWS EC2 | DRF | PostgreSQL | Ready to Join Immediately (Remote/Onsite)</p>
+      <div class="hero-buttons">
+        <a href="assets/udit_e_resume.pdf" target="_blank" class="btn">View Resume</a>
+        <a href="assets/udit_e_resume.pdf" download class="btn-outline">Download Resume</a>
+      </div>
+    </div>
+  </div>
+</section>
 
-  <section id="projects" class="section projects">
-    <h2>Projects</h2>
-  
-    <div class="project-card">
-      <h3>CI/CD Pipeline</h3>
-      <p>A Jenkins + Docker pipeline deployed on AWS EC2.</p>
-    </div>
-  
-    <div class="project-card">
-      <h3>Kubernetes Deployment</h3>
-      <p>Deployed a microservices app using Kubernetes on Minikube with Helm chart support.</p>
-    </div>
-  
-    <div class="project-card">
-      <h3>Infrastructure as Code (IaC)</h3>
-      <p>Created scalable AWS infrastructure using Terraform including EC2, S3, and RDS setup.</p>
-    </div>
-  
-    <div class="project-card">
-      <h3>Monitoring & Logging Stack</h3>
-      <p>Implemented Prometheus + Grafana for monitoring, and ELK Stack for log management on Docker containers.</p>
-    </div>
-  
-    <div class="project-card">
-      <h3>Dockerized Web App</h3>
-      <p>Containerized a full-stack app using Docker, optimized with multi-stage builds and volume persistence.</p>
-    </div>
-  
-    <div class="project-card">
-      <h3>GitHub Actions Workflow</h3>
-      <p>Set up a CI workflow using GitHub Actions to test, lint, and deploy a Node.js app to Heroku automatically.</p>
-    </div>
-  
-    <div class="project-card">
-      <h3>Static Portfolio Deployment</h3>
-      <p>Deployed a static website to AWS S3 with CloudFront for CDN and Route 53 for domain management.</p>
-    </div>
-  </section>
-  
 
-  <section id="contact" class="section contact">
-    <h2>Contact Me</h2>
-  
-    <p>
-      <i class="fas fa-envelope"></i>
-      Email:
-      <a href="mailto:jenauditnarayan578@gmail.com">jenauditnarayan578@gmail.com</a>
-    </p>
-  
-    <p>
-      <i class="fab fa-linkedin"></i>
-      LinkedIn:
-      <a href="#">Not Available</a>
-    </p>
-  
-    <p>
-      <i class="fab fa-instagram"></i>
-      Instagram:
-      <a href="https://instagram.com/your_instagram" target="_blank">Not Available</a>
-    </p>
-  
-    <p>
-      <i class="fab fa-whatsapp"></i>
-      WhatsApp:
-      <a
-        href="https://wa.me/917077719517?text=Hi%2C%20Udit!"
-        target="_blank"
-      >
-        Message Udit
-      </a>
-    </p>
-  </section>
-  
-  
+<!-- ===== ABOUT ===== -->
+<section id="about" class="section">
+  <h2>About Me</h2>
+  <p>
+    I’m a Django backend developer who enjoys building real-world, scalable web apps using Python, PostgreSQL, and REST APIs — with a long-term drive to grow into building high-impact tech products.
+  </p>
+</section>
 
-  <footer>
-    <p>&copy; 2025 Udit. All rights reserved.</p>
-  </footer>
+<!-- ===== SKILLS ===== -->
+<section id="skills" class="section">
+  <h2>Skills</h2>
+  <div class="skills-grid">
+    <!-- Backend Core -->
+    <div class="skill" data-skill="python"><i class="fas fa-code"></i> Python</div>
+    <div class="skill" data-skill="django"><i class="fas fa-feather"></i> Django</div>
+    <div class="skill" data-skill="drf"><i class="fas fa-server"></i> Django REST Framework (DRF)</div>
+    <div class="skill" data-skill="restapi"><i class="fas fa-network-wired"></i> RESTful APIs</div>
 
-  <script src="script.js"></script>
+    <!-- Databases -->
+    <div class="skill" data-skill="postgresql"><i class="fas fa-database"></i> PostgreSQL</div>
+    <div class="skill" data-skill="mysql"><i class="fas fa-database"></i> MySQL</div>
+
+    <!-- Cloud / Deployment -->
+    <div class="skill" data-skill="aws"><i class="fab fa-aws"></i> AWS EC2</div>
+    <div class="skill" data-skill="nginx"><i class="fas fa-server"></i> Nginx</div>
+    <div class="skill" data-skill="gunicorn"><i class="fas fa-server"></i> Gunicorn</div>
+    <div class="skill" data-skill="git"><i class="fab fa-git-alt"></i> Git & GitHub</div>
+
+    <!-- Frontend Basics -->
+    <div class="skill" data-skill="html"><i class="fab fa-html5"></i> HTML</div>
+    <div class="skill" data-skill="css"><i class="fab fa-css3-alt"></i> CSS</div>
+    <div class="skill" data-skill="js"><i class="fab fa-js-square"></i> JavaScript</div>
+
+    <!-- Bonus -->
+    <div class="skill" data-skill="linux"><i class="fab fa-linux"></i> Linux</div>
+    <div class="skill" data-skill="docker"><i class="fab fa-docker"></i> Docker (Learning)</div>
+  </div>
+</section>
+
+
+<!-- ===== SKILL MODAL ===== -->
+<div id="skill-modal" class="modal">
+  <div class="modal-content">
+    <span class="close">&times;</span>
+    <h3 id="skill-title"></h3>
+    <p id="skill-desc"></p>
+  </div>
+</div>
+
+<!-- ===== PROJECTS ===== -->
+<section id="projects" class="section">
+  <h2>Projects</h2>
+  <div class="projects-grid">
+    <div class="project-card">
+      <h3>UrbanCart (E-Commerce Platform)</h3>
+      <p>Full-stack Django + PostgreSQL e-commerce web app hosted on AWS EC2 with Nginx and Gunicorn.</p>
+      <div class="project-buttons">
+        <a href="https://github.com/uditnarayan-dev/urbancart" target="_blank" class="btn">GitHub</a>
+        <a href="http://3.111.130.128:8003/" target="_blank" class="btn-outline">Live</a>
+      </div>
+    </div>
+    <div class="project-card">
+      <h3>Blog API</h3>
+      <p>A RESTful API for managing blog posts, categories, and tags, built using Django REST Framework (DRF) and secured with JWT authentication. </p>
+      <div class="project-buttons">
+        <a href="https://github.com/uditnarayan-dev/Blog_Api" target="_blank" class="btn">GitHub</a>
+        <a href="http://3.111.130.128:8001/" target="_blank" class="btn-outline">Live</a>
+      </div>
+    </div>
+    <div class="project-card">
+      <h3>TodoManager</h3>
+      <p>A simple and efficient web-based to-do list manager built with Django and PostgreSQL.</p>
+      <div class="project-buttons">
+        <a href="https://github.com/uditnarayan-dev/TodoManager" target="_blank" class="btn">GitHub</a>
+        <a href="http://3.111.130.128:8002/" target="_blank" class="btn-outline">Live</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section id="contact" class="section contact-icons">
+  <h2>Contact</h2>
+  <div class="icons-row">
+    <a href="mailto:your@email.com"><i class="fas fa-envelope"></i> Email</a>
+    <a href="https://linkedin.com/in/yourprofile" target="_blank"><i class="fab fa-linkedin"></i> LinkedIn</a>
+    <a href="https://github.com/uditnarayan-dev" target="_blank"><i class="fab fa-github"></i>GitHub</a>
+    <a href="https://wa.me/7077719517" target="_blank"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+  <p>&copy; 2025 Udit Narayan Jena</p>
+</footer>
+
+<script src="js/script.js"></script>
 </body>
 </html>
